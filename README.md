@@ -1,2 +1,19 @@
-# Android-Input-EQ
-Android real-time audio equalizer using AudioRecord and AudioTrack for microphone input and speaker output. Implements 7-band biquad IIR filters (0-8 kHz). Features simple UI with Start/Stop buttons and modern runtime microphone permission handling via registerForActivityResult. Mono audio, moderate latency.
+# Equalizer
+
+> Android real-time 7-band audio equalizer using AudioRecord/AudioTrack with biquad IIR filters (0–8 kHz).
+
+## Tech Stack
+- **Language:** Kotlin, C++
+- **Platform:** Android
+- **Audio Engine:** AudioRecord / AudioTrack (Native DSP)
+
+## Note
+This is the v1 prototype
+
+## Installation
+```bash
+./gradlew assembleDebug
+```
+
+## License
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
